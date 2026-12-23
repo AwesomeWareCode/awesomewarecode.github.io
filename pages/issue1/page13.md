@@ -1,0 +1,1 @@
+[![Page 13. Captions coming soon.](/assets/issues/1/Page_13.png)](/comic)

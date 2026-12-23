@@ -1,0 +1,1 @@
+<script>window.location.href = window.location.href.replace("/bites","/funnybites");</script>

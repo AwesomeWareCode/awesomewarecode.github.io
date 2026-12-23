@@ -1,0 +1,5 @@
+# - [Twitter](https://twitter.com/FunnyWarsZ)
+# - [YouTube](https://www.youtube.com/channel/UC3uV7snYIiFV0YSD5IP0HAQ)
+# - [GitHub](https://github.com/AwesomeSoftInc)
+# - [GameJolt](https://gamejolt.com/@Awesomesoft)
+# - [Bluesky](https://bsky.app/profile/funnywa.rs)

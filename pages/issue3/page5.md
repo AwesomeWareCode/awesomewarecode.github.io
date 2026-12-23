@@ -1,0 +1,1 @@
+![Page 5](/assets/issues/3/comic5.png)
